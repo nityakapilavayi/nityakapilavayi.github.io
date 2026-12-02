@@ -113,3 +113,18 @@ a.navbar-item:hover, a.navbar-item:focus {
   color: var(--text-color);
   font-family: var(--body-font);
 }
+
+.home-button:hover, .home-button:focus {
+  background-color: var(--accent-color);
+  color: var(--text-color);
+}
+
+.contact-button:hover, .contact-button:focus {
+  background-color: var(--accent-color);
+  color: var(--text-color);
+}
+
+.input:hover, .input:focus {
+  border-color: var(--main-color);
+  box-shadow: 0 0 0 0.125em rgba(37, 105, 100, 0.25);
+}
