@@ -1,0 +1,115 @@
+:root {
+  --main-color: #256964;
+  --secondary-color: #6b5b4d;
+  --accent-color: #f9db6d;
+  --background-color: #f4eded;
+  --text-color: #464d77;
+  --heading-font: "Playfair Display", Georgia, serif;
+  --body-font: "Source Sans Pro", Arial, sans-serif;
+  --bulma-body-background-color: var(--background-color);
+}
+
+.hero {
+  background-color: var(--main-color);
+}
+
+.hero-body {
+  text-align: center;
+}
+
+.hero-body .title {
+  font-family: var(--heading-font);
+  color: var(--background-color);
+  font-size: 36pt;
+}
+
+.hero-body .subtitle {
+  font-family: var(--body-font);
+  color: var(--background-color);
+  font-size: 12pt;
+  margin-top: 1.5rem;
+}
+
+.home-page .subtitle {
+  font-family: var(--body-font);
+  color: var(--main-color);
+  font-size: 12pt;
+  padding: 1rem;
+}
+
+.home-page .title {
+  font-family: var(--heading-font);
+  color: var(--text-color);
+  font-size: 36pt;
+}
+
+.submit-button .button {
+  background-color: var(--main-color);
+  color: var(--background-color);
+}
+
+form.box {
+  background-color: var(--background-color);
+  box-shadow: none;
+  padding: 2rem;
+}
+
+.footer {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.box.home-page-box {
+  background-color: var(--accent-color);
+  color: var(--text-color);
+  box-shadow: none;
+  margin-top: 1rem;
+  font-family: var(--heading-font);
+  font-size: 24pt;
+}
+
+.navbar, .navbar-menu {
+  background-color: var(--main-color);
+}
+
+.navbar-item {
+  color: var(--background-color)
+}
+
+a.navbar-item:hover, a.navbar-item:focus {
+  color: var(--accent-color);
+  text-decoration: underline;
+  background-color: var(--main-color);
+  font-weight: bold;
+}
+
+.card {
+  --bulma-card-background-color: var(--background-color);
+  box-shadow: none;
+  --bulma-card-content-padding: 2rem;
+}
+
+.card .card-content .product-number {
+  color: var(--main-color);
+  font-family: var(--body-font);
+}
+
+.box.price-box {
+  background-color: var(--main-color);
+  color: var(--background-color);
+  box-shadow: none;
+  margin: 2rem;
+  font-family: var(--heading-font);
+  font-size: 30pt;
+}
+
+.card .card-content .title {
+  font-family: var(--heading-font);
+  font-size: 30pt;
+  color: var(--text-color);
+}
+
+.card .card-content .content {
+  color: var(--text-color);
+  font-family: var(--body-font);
+}
